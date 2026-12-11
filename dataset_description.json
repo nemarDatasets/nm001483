@@ -1,0 +1,44 @@
+{
+  "Name": "Data underlying the publication \"Detecting Fear of Heights Response to a Virtual Reality Environment Using Functional Near-Infrared Spectroscopy\"",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Thammasan, Nattapong",
+    "Poel, Mannes"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.4121/17302865.v1",
+    "https://data.4tu.nl/articles/_/17302865/1",
+    "https://doi.org/10.3389/fcomp.2021.652550"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Depositor processing (as released)",
+      "Description": "Preprocessed/epoched as released by the depositor: this copy converts the released derivative files, not a raw recording. The release holds only trial segments: per participant 10 trials (5 ground, 5 height) x 27 channels x 300 samples of HbO and HbR (30 s at 10 Hz from stimulus onset). Paper section 2.4.1: channels with severe motion artifacts or without cardiac cycles were excluded, TDDR motion correction, removal of channels with a positive HbO/HbR correlation, 3rd-order Butterworth band-pass 0.01-0.1 Hz, then 'The filtered signals were separated into trials and adjusted with a baseline'. Whether the released rows are before or after these steps is not stated; the continuous recordings and the 20-s rest periods are not in the release."
+    },
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "e53d033c80",
+      "CodeURL": "https://github.com/nemarDatasets/nm000916/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://data.4tu.nl/articles/_/17302865/1",
+      "DOI": "10.4121/17302865.v1",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.3389/fcomp.2021.652550).",
+  "EthicsApprovals": [
+    "approved by Ethics Committee of the Faculty of Electrical Engineering, Mathematics and Computer Science, University of Twente (reference number: RP 2020-76) The study was approved by the institutional ethics committee of University of Twente (reference number: RP 2020-76)."
+  ],
+  "Funding": [
+    "Netherlands Organisation for Scientific Research, 400.17.602",
+    "European Regional Development Fund",
+    "Nederlandse Organisatie voor Wetenschappelijk Onderzoek"
+  ],
+  "Version": "1.0.0"
+}

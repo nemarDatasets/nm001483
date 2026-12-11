@@ -1,0 +1,64 @@
+{
+  "TaskName": "vrheights",
+  "SamplingFrequency": 10.0,
+  "NIRSChannelCount": 54,
+  "NIRSSourceOptodeCount": 27,
+  "NIRSDetectorOptodeCount": 27,
+  "RecordingDuration": 30.0,
+  "RecordingType": "epoched",
+  "FactsProvenance": {
+    "wavelengths": {
+      "Value": [
+        760,
+        850
+      ],
+      "Confidence": "paper",
+      "Source": "doi 10.3389/fcomp.2021.652550, section 2.3 fNIRS Data Acquisition",
+      "Quote": "The near-infrared light is emitted at two nominal wavelengths: 760 and 850 nm.",
+      "Note": "METADATA.txt 'Nominal wavelengths' per channel: Wavelength1 755-758 nm, Wavelength2 841-855 nm (e.g. channel 1 756/853). The files hold HbO/HbR only."
+    },
+    "hb_unit": {
+      "Value": "uM",
+      "Confidence": "stated",
+      "Source": "README.txt (Data specific information)",
+      "Quote": "fNIR signals are measured as haemodynamic responses in micromol (µMol)."
+    },
+    "device": {
+      "Value": "Artinis Brite 24 (OxySoft)",
+      "Confidence": "stated",
+      "Source": "METADATA.txt; README.txt (Methodology)",
+      "Quote": "Device: Artinis Brite24 ... Artinis Brite 24 was used to record HbO and HbR in each channel at a sampling rate of 10 Hz."
+    },
+    "sampling_frequency": {
+      "Value": 10.0,
+      "Confidence": "stated",
+      "Source": "METADATA.txt",
+      "Quote": "Data file sample rate: 10 Hz"
+    },
+    "channel_kinds": {
+      "Value": "HbO (PXX_HbO.csv) and HbR (PXX_HbR.csv), 27 channels",
+      "Confidence": "stated",
+      "Source": "README.txt",
+      "Quote": "HbO refers to oxygenated hemoglobin (O2Hb) channeland HbR refers to deoxygenated hemoglobin (HHb) channel in the fNIRS."
+    },
+    "layout": {
+      "Value": "27 numbered channels over the frontal cortex (Optode.JPG on the 10-20 layout); no source-detector pairs stated",
+      "Confidence": "stated",
+      "Source": "README.txt; Optode.JPG",
+      "Quote": "Optode.jpg: This diagram shows the positioning of the optodes projected on the layout of the 10-20 system."
+    },
+    "path_length": {
+      "Value": {
+        "dpf": 5.73
+      },
+      "Confidence": "stated",
+      "Source": "METADATA.txt",
+      "Quote": "DPF: 5.73"
+    }
+  },
+  "EpochLength": 30.0,
+  "Manufacturer": "Artinis",
+  "ManufacturersModelName": "Brite 24",
+  "NIRSPlacementScheme": "montage relative to the 10-20 system, over prefrontal cortex, dorsolateral prefrontal cortex, anterior prefrontal cortex (see README)",
+  "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
+}
