@@ -1,10 +1,39 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Data underlying the publication \"Detecting Fear of Heights Response to a Virtual Reality Environment Using Functional Near-Infrared Spectroscopy\"",
+  "description": "A BIDS-converted derivative fNIRS dataset of hemoglobin responses (HbO and HbR) recorded with an Artinis Brite 24 system while 29 participants, a control group and a group with fear of heights, experienced ground and height conditions in a virtual reality environment. The release contains preprocessed 30-s trial segments sampled at 10 Hz across 27 frontal channels. It supports the detection of fear-of-heights responses from fNIRS signals.",
+  "methods_description": "Hemoglobin concentration changes were recorded with an Artinis Brite 24 fNIRS device at 10 Hz (nominal wavelengths 760 and 850 nm) during VR exposure to ground and height conditions. The depositor's processing included TDDR motion correction, removal of channels with a positive HbO/HbR correlation, 0.01-0.1 Hz Butterworth band-pass filtering, and trial segmentation with baseline adjustment. Each trial segment was converted to its own SNIRF run.",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
   "authors": {
     "Thammasan, Nattapong": {},
     "Poel, Mannes": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Virtual Reality",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000076142"
+    },
+    {
+      "term": "fear of heights"
+    },
+    {
+      "term": "acrophobia"
+    },
+    {
+      "term": "hemoglobin"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.4121/17302865.v1",
@@ -39,14 +68,11 @@
       "award_number": "400.17.602"
     }
   ],
-  "title": "Data underlying the publication \"Detecting Fear of Heights Response to a Virtual Reality Environment Using Functional Near-Infrared Spectroscopy\"",
-  "license": "CC0-1.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "90.37 MB (290 files)"
   ],
@@ -56,28 +82,6 @@
     ".md",
     ".snirf",
     ".tsv"
-  ],
-  "description": "A BIDS-NIRS conversion of a derivative fNIRS dataset in which 29 participants (15 controls and 14 with fear of heights) viewed ground-level and elevated virtual reality environments. The release holds epoched trial segments of oxygenated and deoxygenated hemoglobin (HbO/HbR), 27 frontal channels sampled at 10 Hz and recorded with an Artinis Brite 24. It supports analysis of fear-of-heights responses to virtual reality exposure.",
-  "methods_description": "Hemodynamic responses were recorded with an Artinis Brite 24 fNIRS system at 10 Hz (nominal wavelengths 760 and 850 nm) while participants experienced ground and height conditions in virtual reality. Each participant has 10 trials (5 ground, 5 height) of 30 s from stimulus onset. The depositor's processing included TDDR motion correction and 0.01-0.1 Hz band-pass filtering.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "virtual reality"
-    },
-    {
-      "term": "fear of heights"
-    },
-    {
-      "term": "acrophobia"
-    },
-    {
-      "term": "hemodynamic response"
-    },
-    {
-      "term": "prefrontal cortex"
-    }
   ],
   "source_hash": "859eab8d4484105382145fa905053a242f2c68df5e5961adef9655f82b691308"
 }
