@@ -1,2 +1,4 @@
-1.0.0	2026-12-15
-  - Clean-history BIDS release with scrubbed recording headers, regular-Git NeuralReport QC, and verified SourceDatasets/EthicsApprovals.
+1.0.0 2026-12-15
+  - NEMAR BIDS conversion of 4TU data underlying fear of heights VR fNIRS (DOI 10.4121/17302865.v1): 289 SNIRF recordings, 2.408 h, CC0-1.0.
+  - Fixes: removed private twin ID leak nm000916 from GeneratedBy CodeURL and summary.json, fixed spliced EthicsApprovals concatenated clauses, rewrote README to remove dead code refs and fix unit contradictions, normalized README.md (removed bare README), ensured .gitattributes has derivatives/neuralreport/** annex.largefiles=nothing, set Version 1.0.0.
+
