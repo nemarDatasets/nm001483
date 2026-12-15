@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data underlying the publication \"Detecting Fear of Heights Response to a Virtual Reality Environment Using Functional Near-Infrared Spectroscopy\"",
-  "description": "A BIDS-converted derivative fNIRS dataset of hemoglobin responses (HbO and HbR) recorded with an Artinis Brite 24 system while 29 participants, a control group and a group with fear of heights, experienced ground and height conditions in a virtual reality environment. The release contains preprocessed 30-s trial segments sampled at 10 Hz across 27 frontal channels. It supports the detection of fear-of-heights responses from fNIRS signals.",
-  "methods_description": "Hemoglobin concentration changes were recorded with an Artinis Brite 24 fNIRS device at 10 Hz (nominal wavelengths 760 and 850 nm) during VR exposure to ground and height conditions. The depositor's processing included TDDR motion correction, removal of channels with a positive HbO/HbR correlation, 0.01-0.1 Hz Butterworth band-pass filtering, and trial segmentation with baseline adjustment. Each trial segment was converted to its own SNIRF run.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) data from 29 participants exposed to ground and height conditions in a virtual reality environment, collected to detect fear-of-heights responses. The release contains preprocessed, epoched 30 s trial segments (5 ground and 5 height trials per participant) of oxygenated and deoxygenated hemoglobin concentration across 27 channels, converted to BIDS-NIRS.",
+  "methods_description": "Recordings were made with an Artinis Brite 24 fNIRS device at 10 Hz. According to the associated paper, processing excluded channels with severe motion artifacts or no cardiac cycles, applied TDDR motion correction, removed channels with positive HbO/HbR correlation, and applied a 3rd-order Butterworth band-pass filter (0.01-0.1 Hz). The signals were then separated into trials and baseline-adjusted.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -15,14 +15,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Virtual Reality",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000076142"
+      "term": "virtual reality"
     },
     {
       "term": "fear of heights"
@@ -32,6 +25,9 @@
     },
     {
       "term": "hemoglobin"
+    },
+    {
+      "term": "Near-infrared spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -83,5 +79,5 @@
     ".snirf",
     ".tsv"
   ],
-  "source_hash": "859eab8d4484105382145fa905053a242f2c68df5e5961adef9655f82b691308"
+  "source_hash": "950cbddde4e8a5ebc455ce74bfd4a9017b85354e078caf1b3565d7e03f31f4f3"
 }
