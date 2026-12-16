@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Data underlying the publication \"Detecting Fear of Heights Response to a Virtual Reality Environment Using Functional Near-Infrared Spectroscopy\"",
-  "description": "Functional near-infrared spectroscopy (fNIRS) data from 29 participants exposed to ground and height conditions in a virtual reality environment, collected to detect fear-of-heights responses. The release contains preprocessed, epoched 30 s trial segments (5 ground and 5 height trials per participant) of oxygenated and deoxygenated hemoglobin concentration across 27 channels, converted to BIDS-NIRS.",
-  "methods_description": "Recordings were made with an Artinis Brite 24 fNIRS device at 10 Hz. According to the associated paper, processing excluded channels with severe motion artifacts or no cardiac cycles, applied TDDR motion correction, removed channels with positive HbO/HbR correlation, and applied a 3rd-order Butterworth band-pass filter (0.01-0.1 Hz). The signals were then separated into trials and baseline-adjusted.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) data from 29 participants exposed to ground and height conditions in a virtual reality environment, collected to detect fear-of-heights responses. The release contains preprocessed, epoched 30-s trial segments of HbO and HbR (5 ground and 5 height trials per participant), converted to BIDS-NIRS SNIRF format.",
+  "methods_description": "fNIRS was recorded with an Artinis Brite 24 device at 10 Hz (27 channels, HbO and HbR). The original processing excluded channels with severe motion artifacts or no cardiac cycle, applied TDDR motion correction, removed channels with positive HbO/HbR correlation, and used a 3rd-order Butterworth band-pass filter (0.01-0.1 Hz). Signals were then split into 30-s trials and baseline-adjusted.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,7 +27,7 @@
       "term": "hemoglobin"
     },
     {
-      "term": "Near-infrared spectroscopy"
+      "term": "anxiety"
     }
   ],
   "related_identifiers": [
@@ -77,7 +77,8 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "950cbddde4e8a5ebc455ce74bfd4a9017b85354e078caf1b3565d7e03f31f4f3"
+  "source_hash": "71f9b4bad9481ce2f66fefffd33a2824894ec59576ef0f4bfe37c70b372589f4"
 }
