@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001483-blue)](https://doi.org/10.82901/nemar.nm001483)
+
 # Data underlying the publication "Detecting Fear of Heights Response to a Virtual Reality Environment Using Functional Near-Infrared Spectroscopy"
 
 NEMAR copy of a public fNIRS data release studying fear of heights in VR, converted to BIDS-NIRS.
